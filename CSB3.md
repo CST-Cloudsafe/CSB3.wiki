@@ -1,4 +1,4 @@
-# CSB 3.6.0 Release note:
+# CSB 3.0.0-beta.6 Release note:
 > 1. firewall一定要開才能登入ui #1
 > 1. 沒有設定郵件時，無法發送email，需要提示使用者郵件設定在哪，或是郵件設定的連接 #4
 > 1. mail修改資訊，要統一中文或英文 #6
